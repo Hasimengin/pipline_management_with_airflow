@@ -1,0 +1,251 @@
+[2026-03-23T22:45:43.675-0400] {manager.py:483} INFO - Processing files using up to 1 processes at a time 
+[2026-03-23T22:45:43.676-0400] {manager.py:484} INFO - Process each file at most once every 30 seconds
+[2026-03-23T22:45:43.676-0400] {manager.py:485} INFO - Checking for new files in /Users/hengin/data_engineering/airflow_basic/airflow/dags every 300 seconds
+[2026-03-23T22:45:43.676-0400] {manager.py:821} INFO - Searching for files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T22:45:43.677-0400] {manager.py:824} INFO - There are 1 files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T22:45:45.536-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.69s           2026-03-24T02:45:45                      45
+================================================================================
+[2026-03-23T22:46:17.425-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.49s           2026-03-24T02:46:17                      12
+================================================================================
+[2026-03-23T22:46:49.597-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.44s           2026-03-24T02:46:49                      12
+================================================================================
+[2026-03-23T22:47:21.413-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.44s           2026-03-24T02:47:21                      12
+================================================================================
+[2026-03-23T22:47:53.397-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.70s           2026-03-24T02:47:53                      12
+================================================================================
+[2026-03-23T22:48:25.695-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  2.15s           2026-03-24T02:48:25                      12
+================================================================================
+[2026-03-23T22:48:57.638-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.80s           2026-03-24T02:48:57                      12
+================================================================================
+[2026-03-23T22:49:29.588-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.80s           2026-03-24T02:49:29                      12
+================================================================================
+[2026-03-23T22:50:01.250-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.55s           2026-03-24T02:50:01                      12
+================================================================================
+[2026-03-23T22:50:32.903-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.56s           2026-03-24T02:50:32                      12
+================================================================================
+[2026-03-23T22:50:44.056-0400] {manager.py:821} INFO - Searching for files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T22:50:44.058-0400] {manager.py:824} INFO - There are 1 files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T22:51:04.688-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.69s           2026-03-24T02:51:04                      12
+================================================================================
+[2026-03-23T22:51:36.418-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.63s           2026-03-24T02:51:36                      12
+================================================================================
+[2026-03-23T22:52:08.180-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.66s           2026-03-24T02:52:08                      12
+================================================================================
+[2026-03-23T22:52:39.777-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.49s           2026-03-24T02:52:39                      12
+================================================================================
+[2026-03-23T22:53:11.350-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.47s           2026-03-24T02:53:11                      12
+================================================================================
+[2026-03-23T22:53:42.994-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.55s           2026-03-24T02:53:42                      12
+================================================================================
+[2026-03-23T22:54:14.572-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.48s           2026-03-24T02:54:14                      12
+================================================================================
+[2026-03-23T22:54:46.145-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.47s           2026-03-24T02:54:46                      12
+================================================================================
+[2026-03-23T22:55:18.071-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.82s           2026-03-24T02:55:18                      45
+================================================================================
+[2026-03-23T22:55:44.373-0400] {manager.py:821} INFO - Searching for files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T22:55:44.374-0400] {manager.py:824} INFO - There are 1 files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T22:55:50.121-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.95s           2026-03-24T02:55:50                      12
+================================================================================
+[2026-03-23T22:56:21.741-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.52s           2026-03-24T02:56:21                      12
+================================================================================
+[2026-03-23T22:56:53.531-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.69s           2026-03-24T02:56:53                      12
+================================================================================
+[2026-03-23T22:57:26.072-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  2.44s           2026-03-24T02:57:26                      12
+================================================================================
+[2026-03-23T22:57:57.657-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.49s           2026-03-24T02:57:57                      12
+================================================================================
+[2026-03-23T22:58:29.388-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.65s           2026-03-24T02:58:29                      12
+================================================================================
+[2026-03-23T22:59:00.970-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.49s           2026-03-24T02:59:00                      12
+================================================================================
+[2026-03-23T22:59:32.570-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.50s           2026-03-24T02:59:32                      12
+================================================================================
+[2026-03-23T23:00:04.498-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.83s           2026-03-24T03:00:04                      12
+================================================================================
+[2026-03-23T23:00:36.074-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.48s           2026-03-24T03:00:36                      12
+================================================================================
+[2026-03-23T23:00:44.385-0400] {manager.py:821} INFO - Searching for files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T23:00:44.387-0400] {manager.py:824} INFO - There are 1 files in /Users/hengin/data_engineering/airflow_basic/airflow/dags
+[2026-03-23T23:01:07.868-0400] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-------------------------------------------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/Users/hengin/data_engineering/airflow_basic/airflow/dags/simple_hello_world.py                           1           0  1.69s           2026-03-24T03:01:07                      12
+================================================================================

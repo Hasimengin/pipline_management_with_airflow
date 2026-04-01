@@ -1,0 +1,14 @@
+2026-03-27 22:03:39,378 WARNING - Could not import pandas. Holidays will not be considered.
+2026-03-27 22:03:39,446 INFO - Loaded executor: :LocalExecutor:
+2026-03-27 22:33:39,559 INFO - checking for stale bundle versions locally
+2026-03-28 06:11:56,838 INFO - checking for stale bundle versions locally
+2026-03-28 06:41:56,833 INFO - checking for stale bundle versions locally
+2026-03-28 07:11:56,916 INFO - checking for stale bundle versions locally
+2026-03-28 07:41:56,961 INFO - checking for stale bundle versions locally
+2026-03-28 08:11:56,995 INFO - checking for stale bundle versions locally
+2026-03-28 09:52:52,195 INFO - checking for stale bundle versions locally
+2026-03-28 14:30:56,963 INFO - checking for stale bundle versions locally
+2026-03-30 06:44:01,262 INFO - checking for stale bundle versions locally
+2026-03-30 07:14:01,311 INFO - checking for stale bundle versions locally
+2026-03-30 21:33:32,165 INFO - checking for stale bundle versions locally
+2026-03-30 22:03:32,275 INFO - checking for stale bundle versions locally

@@ -1,0 +1,77 @@
+[2m2026-03-28T02:03:39.378897Z[0m [[33m[1mwarning  [0m] [1mCould not import pandas. Holidays will not be considered.[0m [[0m[1m[34mairflow.example_dags.plugins.workday[0m][0m [36mloc[0m=[35mworkday.py:41[0m
+[2m2026-03-28T02:03:39.448837Z[0m [[32m[1minfo     [0m] [1mLoaded executor: :LocalExecutor:[0m [[0m[1m[34mairflow.executors.executor_loader[0m][0m [36mloc[0m=[35mexecutor_loader.py:281[0m
+2026-03-28T02:03:40.782040Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:03:40.782212Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:03:40.782322Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:03:40.782421Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:03:40.782515Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:03:40.782608Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:03:41.382120Z [info     ] Starting log server on http://[::]:8793 [airflow.utils.serve_logs.core] loc=core.py:50
+WARNING:  ASGI app factory detected. Using it, but please consider setting the --factory flag explicitly.
+INFO:     Started server process [50286]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://:8793 (Press CTRL+C to quit)
+[2m2026-03-28T02:33:39.559425Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+/Users/hengin/data_engineering/pipline_management_with_airflow/airflow_env/lib/python3.12/site-packages/jwt/api_jwt.py:153 InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 64 bytes for SHA512. See RFC 7518 Section 3.2.
+2026-03-28T02:58:02.254276Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.254576Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.254788Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.254975Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.255174Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.255376Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.255518Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.255583Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.255697Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.255852Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.255900Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.256047Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.256105Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.256194Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.256246Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.256367Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.256395Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.256565Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.257019Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.257353Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.257562Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.257741Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.257936Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:02.258094Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:03.207529Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:03.207764Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:03.207962Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:03.208212Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:03.208365Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:03.208541Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:03.455768Z [info     ] Worker starting up pid=65752   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:65
+2026-03-28T02:58:03.455766Z [info     ] Worker starting up pid=65753   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:65
+2026-03-28T02:58:03.455891Z [info     ] Worker starting up pid=65754   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:65
+2026-03-28T02:58:03.455890Z [info     ] Worker starting up pid=65751   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:65
+/Users/hengin/data_engineering/pipline_management_with_airflow/airflow_env/lib/python3.12/site-packages/airflow/sdk/execution_time/supervisor.py:477 DeprecationWarning: This process (pid=65752) is multi-threaded, use of fork() may lead to deadlocks in the child.
+2026-03-28T02:58:04.069702Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:04.069941Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:04.070094Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:04.070225Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:04.070352Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:04.070479Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:04.123608Z [info     ] Worker starting up pid=65764   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:65
+2026-03-28T02:58:04.965365Z [info     ] Worker starting up pid=65765   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:65
+2026-03-28T02:58:05.020599Z [info     ] setup plugin alembic.autogenerate.schemas [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:05.020808Z [info     ] setup plugin alembic.autogenerate.tables [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:05.020936Z [info     ] setup plugin alembic.autogenerate.types [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:05.021050Z [info     ] setup plugin alembic.autogenerate.constraints [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:05.021177Z [info     ] setup plugin alembic.autogenerate.defaults [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:05.021289Z [info     ] setup plugin alembic.autogenerate.comments [alembic.runtime.plugins] loc=plugins.py:37
+2026-03-28T02:58:05.694104Z [info     ] Worker starting up pid=65774   [airflow.executors.local_executor.LocalExecutor] loc=local_executor.py:65
+[2m2026-03-28T10:11:56.838548Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-28T10:41:56.834024Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-28T11:11:56.916427Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-28T11:41:56.962008Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-28T12:11:56.995120Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-28T13:52:52.196036Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-28T18:30:56.963081Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-30T10:44:01.263195Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-30T11:14:01.311523Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-31T01:33:32.166382Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
+[2m2026-03-31T02:03:32.275535Z[0m [[32m[1minfo     [0m] [1mchecking for stale bundle versions locally[0m [[0m[1m[34mairflow.dag_processing.bundles.base[0m][0m [36mloc[0m=[35mbase.py:223[0m
